@@ -113,6 +113,18 @@ being treated as fact:
   location on the Burapha University Bangsaen campus, not a verified exact
   entrance/parking point.
 
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push/PR and checks the two things
+most likely to drift in a generated static site:
+
+1. Re-runs `python3 scripts/build.py` and fails if the regenerated HTML
+   differs from what's committed (i.e. someone edited `data/species.json`,
+   `templates/`, or `content/` without rebuilding).
+2. Validates that `data/species.json` has at least 6 entries and that every
+   entry has the required fields (including at least one behavior note and
+   one fact) with no duplicate slugs.
+
 ## Deploying (e.g. GitHub Pages)
 
 Since the generated HTML is committed at the repo root, this repo can be
