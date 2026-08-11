@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "ocellaris-clownfish",
+    "common_name": "Ocellaris Clownfish",
+    "scientific_name": "Amphiprion ocellaris",
+    "family": "Pomacentridae (damselfish family)",
+    "image_alt": "Placeholder photo of an Ocellaris clownfish sheltering among sea anemone tentacles",
+    "appearance": "Bright orange body with three vertical white bars outlined in black. A small, deep-bodied fish that grows to about 11 cm (4.3 in).",
+    "habitat": "Shallow tropical reefs and lagoons across the Indo-Pacific, always found living among the tentacles of a host sea anemone.",
+    "diet": "Omnivorous: zooplankton, small crustaceans, algae, and leftover scraps from its host anemone's meals.",
+    "behavior": [
+      "Lives in a strict social hierarchy inside a single host anemone: one dominant breeding female, one breeding male, and several smaller non-breeding fish.",
+      "Coats itself in a layer of mucus that makes it immune to its host anemone's stinging tentacles — a textbook example of mutualistic symbiosis.",
+      "All clownfish are born male; the dominant fish in a group can change sex to become the group's sole breeding female (sequential hermaphroditism).",
+      "Aggressively defends its host anemone from intruders many times its own size."
+    ],
+    "facts": [
+      "Popularized worldwide as the inspiration for the character Nemo.",
+      "A clownfish rarely strays far from its host anemone — losing it usually means quick death to predators.",
+      "The anemone benefits too: clownfish chase off anemone-eating fish, and their waste helps fertilize it."
+    ],
+    "conservation_status": "Not currently threatened. Heavily bred in captivity for the aquarium trade, which reduces pressure on wild populations.",
+    "exhibit_note": "Genuinely native to Indo-Pacific reefs and one of the most commonly exhibited species in Southeast Asian public aquariums."
+  },
+  {
+    "slug": "tiger-tail-seahorse",
+    "common_name": "Tiger Tail Seahorse",
+    "scientific_name": "Hippocampus comes",
+    "family": "Syngnathidae (seahorses and pipefish)",
+    "image_alt": "Placeholder photo of a tiger tail seahorse gripping a strand of seagrass with its tail",
+    "appearance": "Slender seahorse up to about 18 cm tall, usually yellow-brown to near-black with dark banding along the tail.",
+    "habitat": "Seagrass beds, muddy reefs, and coastal waters of the Indo-West Pacific, including the Gulf of Thailand.",
+    "diet": "Carnivorous ambush predator; sucks tiny crustaceans such as copepods and mysid shrimp through its tube-like snout.",
+    "behavior": [
+      "Anchors itself to seagrass, soft coral, or netting with its prehensile tail rather than swimming freely in open water.",
+      "Forms monogamous pair bonds and performs a daily greeting dance with its partner.",
+      "Males, not females, carry the fertilized eggs in a specialized brood pouch until they hatch.",
+      "Changes color to blend with its surroundings as camouflage against predators."
+    ],
+    "facts": [
+      "Male seahorses give birth — one of the very few animal groups where males carry the pregnancy.",
+      "Seahorses have no stomach and must eat almost constantly to survive.",
+      "Their bent-neck body shape is unique among fish and evolved for slow, precise ambush hunting."
+    ],
+    "conservation_status": "Listed as Vulnerable on the IUCN Red List, threatened by habitat loss and collection for traditional medicine and the curio trade.",
+    "exhibit_note": "Native to Southeast Asian coastal waters; seahorses are a popular feature of the aquarium's ornamental fish and sealife displays."
+  },
+  {
+    "slug": "orange-spotted-grouper",
+    "common_name": "Orange-spotted Grouper",
+    "scientific_name": "Epinephelus coioides",
+    "family": "Serranidae (groupers)",
+    "image_alt": "Placeholder photo of an orange-spotted grouper resting near reef structure",
+    "appearance": "Heavy-bodied, olive to grey-brown fish covered in small orange-brown spots, growing over 1 m long.",
+    "habitat": "Coastal reefs, estuaries, and mangrove-fringed waters of the Indo-West Pacific, including the Gulf of Thailand, where it is also farmed commercially.",
+    "diet": "Carnivorous ambush predator, feeding on smaller fish, shrimp, and crabs.",
+    "behavior": [
+      "Spends most of its time resting near reef structure, caves, or wrecks, relying on camouflage and a sudden lunge to catch prey rather than active chasing.",
+      "Generally solitary and territorial as an adult, defending a favored shelter site.",
+      "Like many groupers, begins life as a female and can later change sex to male (protogynous hermaphroditism).",
+      "Mainly active around dawn and dusk."
+    ],
+    "facts": [
+      "One of Southeast Asia's most important aquaculture food fish, farmed extensively in Thailand.",
+      "Can shift its body pattern and shade within seconds to match its surroundings.",
+      "Individual groupers can live for well over a decade."
+    ],
+    "conservation_status": "Listed as Near Threatened by the IUCN, with wild stocks under fishing pressure; farmed grouper supply much of the market demand.",
+    "exhibit_note": "A Gulf of Thailand native and a classic \"economic fish\" species featured in Southeast Asian public aquariums."
+  },
+  {
+    "slug": "giant-grouper",
+    "common_name": "Giant Grouper",
+    "scientific_name": "Epinephelus lanceolatus",
+    "family": "Serranidae (groupers)",
+    "image_alt": "Placeholder photo of a giant grouper, one of the largest bony reef fish",
+    "appearance": "The largest bony fish found on reefs. Juveniles are yellow with black swirls; adults turn mottled grey-brown and can exceed 2 m and 400 kg.",
+    "habitat": "Coral and rocky reefs, caves, wrecks, and harbors across the Indo-Pacific.",
+    "diet": "Opportunistic carnivore that ambushes fish, small sharks and rays, crustaceans, and occasionally sea turtles.",
+    "behavior": [
+      "Adults are solitary and strongly territorial, often adopting a single cave or wreck as a long-term home.",
+      "Ambush predator: hangs almost motionless near cover, then engulfs prey whole with a powerful, near-instant gape.",
+      "Juveniles display very different coloring from adults, which may help reduce competition and aggression between age groups.",
+      "Generally slow-moving and calm around divers despite its size, though it will investigate anything that looks like food."
+    ],
+    "facts": [
+      "One of the largest bony fish species in the world.",
+      "Individuals in public aquariums can become tame enough to recognize their keepers at feeding time.",
+      "Like other groupers, giant groupers can change sex from female to male as they mature."
+    ],
+    "conservation_status": "Listed as Vulnerable on the IUCN Red List due to overfishing and slow reproduction.",
+    "exhibit_note": "A dramatic, well-documented centerpiece species for large-tank displays in Southeast Asian public aquariums."
+  },
+  {
+    "slug": "giant-moray",
+    "common_name": "Giant Moray Eel",
+    "scientific_name": "Gymnothorax javanicus",
+    "family": "Muraenidae (moray eels)",
+    "image_alt": "Placeholder photo of a giant moray eel with its head emerging from a reef crevice",
+    "appearance": "Elongated, scaleless body with a leopard-like pattern of dark spots on a pale to yellowish background. The largest moray in the Indo-Pacific, reaching around 3 m.",
+    "habitat": "Coral reefs and lagoons throughout the Indo-Pacific, sheltering in crevices and caves by day.",
+    "diet": "Carnivorous; hunts fish, crabs, octopuses, and other reef creatures, mostly at night.",
+    "behavior": [
+      "Spends daylight hours hidden in reef crevices with only its head visible, rhythmically opening and closing its mouth — this is how it pumps water over its gills to breathe, not a sign of aggression.",
+      "Primarily nocturnal, emerging at night to actively hunt.",
+      "Has a highly developed sense of smell and a second set of jaws in its throat (pharyngeal jaws) that shoot forward to drag prey down its gullet.",
+      "Known to form rare hunting partnerships with roving groupers, each flushing prey toward the other."
+    ],
+    "facts": [
+      "Its pharyngeal jaws were the first confirmed example of this feeding mechanism in any vertebrate.",
+      "Despite a fearsome reputation, giant morays are shy around humans; bites are almost always mistaken identity during hand-feeding.",
+      "Can squeeze its entire body into surprisingly small crevices thanks to a lack of pectoral and pelvic fins."
+    ],
+    "conservation_status": "Not currently listed as threatened, though local populations can be affected by reef degradation.",
+    "exhibit_note": "A well-documented Indo-Pacific reef species and a staple of moray/eel exhibits in the region."
+  },
+  {
+    "slug": "blacktip-reef-shark",
+    "common_name": "Blacktip Reef Shark",
+    "scientific_name": "Carcharhinus melanopterus",
+    "family": "Carcharhinidae (requiem sharks)",
+    "image_alt": "Placeholder photo of a blacktip reef shark patrolling a shallow reef flat",
+    "appearance": "Slender grey-brown shark up to about 1.6 m long, identified by the black tips on its dorsal and tail fins.",
+    "habitat": "Shallow tropical reef flats, lagoons, and reef edges across the Indo-Pacific, often in water barely deep enough to cover its back.",
+    "diet": "Carnivorous; feeds on small reef fish, octopuses, crustaceans, and mollusks.",
+    "behavior": [
+      "Often patrols the same stretch of reef for years, showing strong site fidelity.",
+      "Usually seen alone or in small, loose groups rather than large schools.",
+      "Most active around dawn, dusk, and at night, though it is also commonly seen patrolling reef flats by day.",
+      "Skittish around humans and quick to retreat rather than confront divers or swimmers."
+    ],
+    "facts": [
+      "One of the most common sharks on Indo-Pacific coral reefs and a key indicator species for reef health.",
+      "Like other requiem sharks, it must keep swimming to force oxygenated water over its gills.",
+      "Females give birth to live pups, often using shallow lagoons as natural nursery grounds."
+    ],
+    "conservation_status": "Listed as Vulnerable on the IUCN Red List, with populations declining across much of its range due to fishing pressure.",
+    "exhibit_note": "A commonly exhibited reef shark species in Southeast Asian public aquariums; included here as representative of shark/ray displays."
+  },
+  {
+    "slug": "bluespotted-ribbontail-ray",
+    "common_name": "Bluespotted Ribbontail Ray",
+    "scientific_name": "Taeniura lymma",
+    "family": "Dasyatidae (stingrays)",
+    "image_alt": "Placeholder photo of a bluespotted ribbontail ray resting on sand",
+    "appearance": "Flattened, oval body up to about 35 cm across, yellowish-brown and covered in vivid electric-blue spots, with one or two long tail spines.",
+    "habitat": "Shallow coral reefs, sandy lagoons, and reef flats of the Indo-Pacific.",
+    "diet": "Carnivorous; digs in sand for worms, small crustaceans, and mollusks.",
+    "behavior": [
+      "Spends much of the day resting partly buried in sand, only its eyes and spiracles visible, becoming more active around dusk to hunt.",
+      "Uses its venomous tail spine purely for defense — it will not attack unless stepped on or grabbed.",
+      "Detects buried prey using electroreceptors on its snout that sense the tiny electrical fields living animals give off.",
+      "Usually solitary, but sometimes rests in loose groups on the same sandy patch."
+    ],
+    "facts": [
+      "Its striking blue spots may act as a warning signal to potential predators about its venomous spine.",
+      "Despite the venomous spine, it is shy and non-aggressive; most stings happen when people accidentally step on a buried ray.",
+      "Recent genetic research suggests what was once called Taeniura lymma may actually be more than one distinct species across its range."
+    ],
+    "conservation_status": "Listed as Near Threatened by the IUCN due to habitat loss and incidental capture in coastal fisheries.",
+    "exhibit_note": "A widely exhibited Indo-Pacific reef ray, commonly paired with reef shark displays in the region's public aquariums."
+  },
+  {
+    "slug": "red-lionfish",
+    "common_name": "Red Lionfish",
+    "scientific_name": "Pterois volitans",
+    "family": "Scorpaenidae (scorpionfish)",
+    "image_alt": "Placeholder photo of a red lionfish with its fan-like venomous spines flared",
+    "appearance": "Striking reddish-brown and white striped body with elaborately fan-like, venomous pectoral and dorsal spines.",
+    "habitat": "Native to Indo-Pacific reefs, rocky areas, and lagoons; famously invasive in the Atlantic and Caribbean, where it has no natural predators.",
+    "diet": "Carnivorous ambush predator that eats small fish and crustaceans, sometimes swallowing prey nearly as large as itself.",
+    "behavior": [
+      "Hunts mainly at dusk and night, using its fan-like fins to corner small fish against reef structure before swallowing them whole.",
+      "Slow, deliberate swimmer that relies on camouflage and venomous spines rather than speed for protection.",
+      "Generally solitary and mildly territorial, though juveniles sometimes rest in loose groups.",
+      "Flares its spines and fins as a warning display when threatened rather than fleeing."
+    ],
+    "facts": [
+      "Its 18 venomous spines deliver a painful but rarely fatal sting used purely for defense, not hunting.",
+      "In its native Indo-Pacific range it is naturally kept in check by predators and competition — a balance missing in the Atlantic, where it has become a major invasive species.",
+      "A single lionfish can sharply reduce local reef fish populations by consuming huge numbers of juveniles."
+    ],
+    "conservation_status": "Not threatened in its native range; considered a damaging invasive species outside it.",
+    "exhibit_note": "Native to Indo-Pacific reefs and a common ornamental/venomous-fish exhibit species in the region."
+  },
+  {
+    "slug": "copperband-butterflyfish",
+    "common_name": "Copperband Butterflyfish",
+    "scientific_name": "Chelmon rostratus",
+    "family": "Chaetodontidae (butterflyfish)",
+    "image_alt": "Placeholder photo of a copperband butterflyfish showing its long tweezer-like snout",
+    "appearance": "Laterally flattened, silvery-white body with four bold copper-orange vertical bands and a false eyespot near the tail; a long, tweezer-like snout.",
+    "habitat": "Coral and rocky reefs, lagoons, and estuaries of the Indo-West Pacific, including the Gulf of Thailand.",
+    "diet": "Uses its elongated snout to pick small invertebrates, worms, and coral polyps out of tight crevices; also known to eat pest anemones.",
+    "behavior": [
+      "Usually seen alone or in pairs, picking slowly and methodically over reef structure rather than schooling.",
+      "Its long snout is a specialized tool for reaching prey hidden deep in reef crevices that other fish cannot access.",
+      "The dark false eyespot near its tail may confuse predators about which end is the head, redirecting attacks away from vital organs.",
+      "Shy and easily stressed compared to many other reef fish, quick to retreat into cover."
+    ],
+    "facts": [
+      "The false eyespot near its tail is a classic example of anti-predator mimicry seen across many reef fish families.",
+      "Its tweezer-like mouth lets it feed on tube worms and other prey inaccessible to blunter-snouted fish.",
+      "Popular in the aquarium trade for controlling pest Aiptasia anemones, though it can be difficult to feed in captivity."
+    ],
+    "conservation_status": "Not currently listed as threatened, though sensitive to reef habitat degradation.",
+    "exhibit_note": "A well-documented Indo-Pacific reef species commonly kept in ornamental reef displays."
+  },
+  {
+    "slug": "longfin-bannerfish",
+    "common_name": "Longfin Bannerfish",
+    "scientific_name": "Heniochus acuminatus",
+    "family": "Chaetodontidae (butterflyfish)",
+    "image_alt": "Placeholder photo of longfin bannerfish drifting in a loose school above the reef",
+    "appearance": "Black-and-white banded body with a dramatically elongated white dorsal fin streamer; older adults develop a small hump above the eyes.",
+    "habitat": "Coral reefs, lagoons, and open sandy areas of the Indo-Pacific, from shallow reef flats to deeper drop-offs.",
+    "diet": "Omnivorous, picking zooplankton, small invertebrates, and algae from the water column and reef surface.",
+    "behavior": [
+      "Juveniles often act as cleaner fish, picking parasites off larger fish — an unusual behavior for the butterflyfish family.",
+      "Frequently seen in loose schools drifting in midwater above the reef, unusual among butterflyfish, which are typically solitary or paired.",
+      "Its long dorsal streamer may help confuse predators about the fish's true size and swimming direction.",
+      "Active during the day and shelters in reef structure at night."
+    ],
+    "facts": [
+      "Often mistaken for the Moorish idol due to similar black-and-white banding and a long dorsal streamer, though the two are not closely related.",
+      "Juveniles' cleaning behavior fades as they mature into adults.",
+      "Its dramatic fin streamer can be longer than the rest of the fish's body."
+    ],
+    "conservation_status": "Not currently listed as threatened; widespread and common across its range.",
+    "exhibit_note": "A common Indo-Pacific reef species frequently displayed in Southeast Asian public aquariums."
+  }
+]

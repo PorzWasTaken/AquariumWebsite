@@ -1,0 +1,39 @@
+<section class="hero">
+  <div class="container">
+    <h1>Species Directory</h1>
+    <p>
+      Marine species associated with the Institute of Marine Science /
+      Bangsaen Aquarium and the Gulf of Thailand. Select a species to read
+      about its appearance, habitat, diet, behavior, and a few genuinely
+      interesting facts.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="verify-notice" role="note">
+      <strong>About this list</strong>
+      This directory couldn't be checked against the aquarium's exact,
+      current exhibit inventory. Species were chosen because they are
+      genuinely native to the Gulf of Thailand or commonly exhibited in
+      Southeast Asian public aquariums — each species page notes this
+      explicitly rather than presenting an unverified guess as confirmed
+      fact.
+    </div>
+
+    <div>
+      <label for="species-search"><strong>Filter species</strong></label><br>
+      <input
+        type="search"
+        id="species-search"
+        placeholder="Search by name, e.g. shark, clownfish, grouper…"
+        style="width:100%;max-width:28rem;padding:0.6rem 0.8rem;margin-top:0.4rem;border:1px solid var(--color-border);border-radius:8px;font-size:1rem;">
+      <p id="species-search-status" class="photo-caption" aria-live="polite"></p>
+    </div>
+
+    <div class="card-grid">
+{{SPECIES_CARDS}}
+    </div>
+  </div>
+</section>

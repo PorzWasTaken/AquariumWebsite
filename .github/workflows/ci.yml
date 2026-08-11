@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-check:
+    name: Generated HTML matches source
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Regenerate site from data/species.json + templates
+        run: python3 scripts/build.py
+
+      - name: Fail if regenerated output differs from committed output
+        run: |
+          if ! git diff --quiet; then
+            echo "::error::Generated HTML is out of date. Run 'python3 scripts/build.py' and commit the result."
+            git diff --stat
+            exit 1
+          fi
+
+      - name: Validate species.json structure
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+
+          REQUIRED_FIELDS = [
+              "slug", "common_name", "scientific_name", "family", "image_alt",
+              "appearance", "habitat", "diet", "behavior", "facts",
+              "conservation_status", "exhibit_note",
+          ]
+
+          with open("data/species.json", encoding="utf-8") as f:
+              species_list = json.load(f)
+
+          if len(species_list) < 6:
+              sys.exit(f"Expected at least 6 species, found {len(species_list)}")
+
+          slugs = set()
+          for entry in species_list:
+              missing = [field for field in REQUIRED_FIELDS if field not in entry]
+              if missing:
+                  sys.exit(f"{entry.get('slug', '?')} is missing fields: {missing}")
+              if not entry["behavior"] or not entry["facts"]:
+                  sys.exit(f"{entry['slug']} must have at least one behavior note and one fact")
+              if entry["slug"] in slugs:
+                  sys.exit(f"Duplicate species slug: {entry['slug']}")
+              slugs.add(entry["slug"])
+
+          print(f"OK: {len(species_list)} species entries validated")
+          EOF
