@@ -34,6 +34,8 @@ content/*.html         Hand-written body content for the static pages (home, abo
 scripts/build.py       Renders templates + content + species.json into the final HTML files
 css/style.css          One stylesheet for the whole site (mobile-first, responsive)
 js/main.js             Mobile nav toggle + client-side species search filter (progressive enhancement)
+images/                Hero photos + one photo per species, committed in-repo (not hotlinked)
+images/CREDITS.md      Source URL + license for every image in images/
 index.html, about.html,
 conservation.html,
 contact.html,
@@ -88,10 +90,11 @@ species page's "About this entry" note). Treat the species list as
 representative and well-researched, not as a confirmed inventory of what's
 on display at any given time.
 
-Photos are not included (no licensed images were available for this
-project) — species pages show a labeled placeholder graphic instead, with a
-note that a real, attributed photo should be added before any real-world
-publication.
+Each species page and directory card shows a real photo (sourced from
+Wikimedia Commons, preferring public-domain/CC0 images and falling back to
+CC BY / CC BY-SA with attribution where no PD/CC0 photo of that exact
+species was available). See `images/CREDITS.md` for the source URL and
+license of every image, including the two home-page hero photos.
 
 ## Placeholder / unverified visitor-info fields
 

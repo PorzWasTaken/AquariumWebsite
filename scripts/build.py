@@ -95,7 +95,9 @@ def render_species_card(species):
         ]
     ).lower()
     return """      <div class="card" data-species-card data-search="{search}">
-        <div class="photo-placeholder card-photo" role="img" aria-label="{alt}">🐟</div>
+        <div class="card-photo">
+          <img src="{image}" alt="{alt}" loading="lazy" decoding="async" width="640" height="400">
+        </div>
         <div class="card-body">
           <h3>{name}</h3>
           <p class="scientific-name">{scientific}</p>
@@ -104,6 +106,7 @@ def render_species_card(species):
         </div>
       </div>""".format(
         search=html.escape(search_terms),
+        image=html.escape("../" + species["image"]),
         alt=html.escape(species["image_alt"]),
         name=html.escape(species["common_name"]),
         scientific=html.escape(species["scientific_name"]),
@@ -139,8 +142,10 @@ def render_species_detail(layout_tpl, species):
     <p class="breadcrumb"><a href="index.html">Species Directory</a> / {name}</p>
     <div class="species-hero">
       <div>
-        <div class="photo-placeholder" role="img" aria-label="{alt}">🐠</div>
-        <p class="photo-caption">Photo placeholder — no licensed photo included. Attribution/credit to be added when a real image is sourced.</p>
+        <div class="species-photo">
+          <img src="../{image}" alt="{alt}" loading="lazy" decoding="async" width="900" height="700">
+        </div>
+        <p class="photo-caption">Photo: {credit}.</p>
       </div>
       <div>
         <h1>{name}</h1>
@@ -183,7 +188,9 @@ def render_species_detail(layout_tpl, species):
         diet=html.escape(species["diet"]),
         behavior=behavior_html,
         facts=facts_html,
+        image=html.escape(species["image"]),
         alt=html.escape(species["image_alt"]),
+        credit=html.escape(species["image_credit"]),
         exhibit_note=html.escape(species["exhibit_note"]),
     )
 
